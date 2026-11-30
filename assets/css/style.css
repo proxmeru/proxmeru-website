@@ -435,7 +435,8 @@ body.light .social-icon { background: rgba(0,0,0,0.04); }
   .hero-stats { flex-direction: column; }
   .stat-divider { width: 80%; height: 1px; }
   .hero-ctas { flex-direction: column; align-items: stretch; }
-  .hero-ctas > a { width: 100%; white-space: normal; }
+  .hero-ctas .btn-primary,
+  .hero-ctas .btn-ghost { width: 100%; white-space: normal; }
 }
 
 /* TICKER */
@@ -1425,7 +1426,7 @@ body.light .social-icon { background: rgba(0,0,0,0.04); }
 /* HERO STATS BAR */
 
 @media (max-width: 600px) {
-  .mockup-stats { grid-template-columns: 1fr; }
+  .mockup-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .mockup-stat:nth-child(3) { display: none; }
 }
 
