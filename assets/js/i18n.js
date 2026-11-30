@@ -2,7 +2,7 @@ const t = {
   pt: {
     "nav.home": "Início", "nav.solutions": "Soluções", "nav.insights": "Insights",
     "nav.contact": "Contacto", "nav.cta": "Falar com Especialista", "nav.coryntel": "Conheça Coryntel Software",
-    "hero.tag": "Engenharia de Software & Cloud — Escala Global",
+    "hero.tag": "Engenharia de Software & Cloud",
     "hero.h1a": "Infraestrutura que",
     "hero.h1b": "Escala com o seu Negócio",
     "hero.sub": "Modernize a sua operação com arquiteturas cloud de alta disponibilidade, automação inteligente e engenharia de software que suporta empresas exigentes nos mercados europeu, americano e brasileiro.",
@@ -209,7 +209,7 @@ const t = {
   en: {
     "nav.home": "Home", "nav.solutions": "Solutions", "nav.insights": "Insights",
     "nav.contact": "Contact", "nav.cta": "Talk to a Specialist", "nav.coryntel": "Discover Coryntel Software",
-    "hero.tag": "Software Engineering & Cloud — Global Scale",
+    "hero.tag": "Software Engineering & Cloud",
     "hero.h1a": "Infrastructure that",
     "hero.h1b": "Scales with Your Business",
     "hero.sub": "Modernize your operations with high-availability cloud architectures, intelligent automation and software engineering built for demanding enterprises across European, American and Brazilian markets.",
